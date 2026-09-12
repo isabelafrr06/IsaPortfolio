@@ -10,9 +10,9 @@ export default function SectionHeading({
   className?: string;
 }) {
   return (
-    <header className={`mb-16 md:mb-20 ${className}`}>
+    <header className={`mb-10 md:mb-12 ${className}`}>
       {eyebrow ? (
-        <div className="flex items-center gap-3 mb-5">
+        <div className="flex items-center gap-3 mb-4">
           <span className="w-10 h-px bg-primary" />
           <span className="font-mono text-tertiary uppercase tracking-[0.3em] text-xs">
             {eyebrow}

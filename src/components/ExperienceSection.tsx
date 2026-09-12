@@ -13,7 +13,7 @@ export default function ExperienceSection({ dict }: { dict: ExpDict }) {
         {dict.items.map((item, i) => (
           <li
             key={item.title}
-            className="group flex flex-col md:flex-row gap-6 md:gap-8 border-b border-outline-variant/10 py-10 first:pt-0"
+            className="group flex flex-col md:flex-row gap-6 md:gap-8 border-b border-outline-variant/10 py-8 md:py-10 first:pt-0 last:border-b-0 last:pb-0"
           >
             <span
               aria-hidden

@@ -12,7 +12,7 @@ export default function Section({
   containerClassName?: string;
 }) {
   return (
-    <section id={id} className={`scroll-mt-24 py-24 md:py-32 ${className}`}>
+    <section id={id} className={`scroll-mt-24 py-12 md:py-16 ${className}`}>
       <div
         className={`max-w-[1440px] mx-auto px-6 md:px-12 ${containerClassName}`}
       >

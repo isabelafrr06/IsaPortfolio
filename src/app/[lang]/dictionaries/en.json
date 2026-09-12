@@ -35,17 +35,16 @@
     ],
     "facts": [
       { "label": "Based in", "value": "Heredia, Costa Rica" },
-      { "label": "Languages", "value": "Spanish native · English B2+" },
-      { "label": "Focus", "value": "Full-stack web development" },
-      { "label": "Availability", "value": "Open to opportunities" }
+      { "label": "Languages", "value": "Spanish native · English B2+" }
     ],
     "educationLabel": "Education",
     "degreeTitle": "B.Sc. in Computing",
     "university": "University of Costa Rica",
-    "degreeYear": "2025",
     "degreeDescription": "Specialized in software development, covering algorithmic efficiency, software architecture, and user-centric design. Completed research in integrated software systems and cloud infrastructure.",
     "statusValue": "Graduated",
     "focusValue": "Software Development",
+    "fullStackValue": "Full-Stack",
+    "availabilityValue": "Open to opportunities",
     "portraitAlt": "Isabela Rodríguez Rocha"
   },
   "experience": {
@@ -53,16 +52,22 @@
     "sectionTitle": "Professional Experience",
     "items": [
       {
+        "period": "2025 — Present",
+        "title": "Software Freelancer",
+        "company": "Independent",
+        "description": "Developing custom web applications and software solutions for clients and independent projects. Managing the full project lifecycle from UI/UX design and architecture to development, database integration, and cloud deployment."
+      },
+      {
         "period": "2024",
         "title": "Supervised Professional Practice",
         "company": "UCR - Aldeas SOS",
         "description": "Collaborated with a team to build internal software tools for a non-profit organization, improving data management and streamlining daily operations. Gained hands-on experience in full-stack development, agile workflows, and delivering solutions aligned with real user needs."
       },
       {
-        "period": "2020 — Present",
+        "period": "2020 — 2024",
         "title": "Computer Technician",
         "company": "Independent Consultancy",
-        "description": "Provided technical support to individuals and small businesses, handling hardware repairs, software installations, and network setup. Extended this work into web development by building and deploying IsaStore CR, my own live e-commerce platform. Developed strong diagnostic skills and the ability to explain technical concepts in accessible language."
+        "description": "Provided technical support to individuals and small businesses, handling hardware repairs, software installations, and network setup. Developed strong diagnostic skills and the ability to explain technical concepts in accessible language."
       },
       {
         "period": "2019 — 2020",

@@ -13,7 +13,7 @@ import {
   SiFirebase,
   SiHtml5,
   SiReact,
-  SiTailwindcss,
+  SiTypescript,
   SiNodedotjs,
   SiDotnet,
 } from "react-icons/si";
@@ -35,7 +35,7 @@ const techStack: { name: string; Icon: IconType }[] = [
   { name: "Firebase", Icon: SiFirebase },
   { name: "HTML/CSS", Icon: SiHtml5 },
   { name: "React.js", Icon: SiReact },
-  { name: "Tailwind", Icon: SiTailwindcss },
+  { name: "TypeScript", Icon: SiTypescript },
   { name: "Node.js", Icon: SiNodedotjs },
   { name: ".NET", Icon: SiDotnet },
 ];

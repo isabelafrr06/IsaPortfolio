@@ -50,14 +50,9 @@ export default function AboutSection({ dict }: { dict: AboutDict }) {
               </span>
             </div>
 
-            <div className="flex items-start justify-between gap-4 mb-2">
-              <h3 className="text-2xl font-[family-name:var(--font-headline)] font-bold text-on-surface">
-                {dict.degreeTitle}
-              </h3>
-              <span className="text-tertiary font-mono text-sm shrink-0 mt-1">
-                {dict.degreeYear}
-              </span>
-            </div>
+            <h3 className="text-2xl font-[family-name:var(--font-headline)] font-bold text-on-surface mb-2">
+              {dict.degreeTitle}
+            </h3>
 
             <p className="text-primary text-lg font-medium mb-6">
               {dict.university}
@@ -67,12 +62,18 @@ export default function AboutSection({ dict }: { dict: AboutDict }) {
               {dict.degreeDescription}
             </p>
 
-            <div className="flex flex-wrap gap-3 mt-auto">
+            <div className="flex flex-wrap gap-2.5 sm:gap-3 mt-auto pt-6">
               <span className="bg-surface-container-high px-3 py-1 text-xs font-mono border border-outline-variant/20 text-tertiary rounded-sm">
                 {dict.statusValue}
               </span>
               <span className="bg-surface-container-high px-3 py-1 text-xs font-mono border border-outline-variant/20 rounded-sm">
                 {dict.focusValue}
+              </span>
+              <span className="bg-surface-container-high px-3 py-1 text-xs font-mono border border-outline-variant/20 rounded-sm">
+                {dict.fullStackValue}
+              </span>
+              <span className="bg-surface-container-high px-3 py-1 text-xs font-mono border border-outline-variant/20 text-tertiary rounded-sm">
+                {dict.availabilityValue}
               </span>
             </div>
           </div>

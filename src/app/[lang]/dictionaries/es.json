@@ -35,17 +35,16 @@
     ],
     "facts": [
       { "label": "Ubicación", "value": "Heredia, Costa Rica" },
-      { "label": "Idiomas", "value": "Español nativo · Inglés B2+" },
-      { "label": "Enfoque", "value": "Desarrollo web full-stack" },
-      { "label": "Disponibilidad", "value": "Abierta a oportunidades" }
+      { "label": "Idiomas", "value": "Español nativo · Inglés B2+" }
     ],
     "educationLabel": "Formación Académica",
     "degreeTitle": "Bach. en Computación",
     "university": "Universidad de Costa Rica",
-    "degreeYear": "2025",
     "degreeDescription": "Especializada en desarrollo de software, abarcando eficiencia algorítmica, arquitectura de software y diseño centrado en el usuario. Completé investigación en sistemas de software integrados e infraestructura en la nube.",
     "statusValue": "Graduada",
     "focusValue": "Desarrollo de Software",
+    "fullStackValue": "Full-Stack",
+    "availabilityValue": "Abierta a oportunidades",
     "portraitAlt": "Isabela Rodríguez Rocha"
   },
   "experience": {
@@ -53,16 +52,22 @@
     "sectionTitle": "Experiencia Profesional",
     "items": [
       {
+        "period": "2025 — Actualidad",
+        "title": "Desarrolladora de Software Freelance",
+        "company": "Independiente",
+        "description": "Desarrollo de aplicaciones web y soluciones de software full-stack a la medida para clientes y proyectos independientes. Gestión del ciclo completo, desde diseño UI/UX y arquitectura de sistemas hasta implementación, integración de bases de datos y despliegue en la nube."
+      },
+      {
         "period": "2024",
         "title": "Práctica Profesional Supervisada",
         "company": "UCR - Aldeas SOS",
         "description": "Colaboré con un equipo para construir herramientas de software internas para una organización sin fines de lucro, mejorando la gestión de datos y optimizando las operaciones diarias. Adquirí experiencia práctica en desarrollo full-stack, metodologías ágiles y entrega de soluciones alineadas con las necesidades reales del usuario."
       },
       {
-        "period": "2020 — Actualidad",
+        "period": "2020 — 2024",
         "title": "Técnica en Computación",
         "company": "Consultoría Independiente",
-        "description": "Brindé soporte técnico a personas y pequeñas empresas, gestionando reparaciones de hardware, instalación de software y configuración de redes. Extendí este trabajo al desarrollo web construyendo y desplegando IsaStore CR, mi propia plataforma de comercio electrónico en línea. Desarrollé sólidas habilidades de diagnóstico y la capacidad de explicar conceptos técnicos en un lenguaje accesible."
+        "description": "Brindé soporte técnico a personas y pequeñas empresas, gestionando reparaciones de hardware, instalación de software y configuración de redes. Desarrollé sólidas habilidades de diagnóstico y la capacidad de explicar conceptos técnicos en un lenguaje accesible."
       },
       {
         "period": "2019 — 2020",

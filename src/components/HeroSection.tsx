@@ -15,7 +15,7 @@ export default function HeroSection({
   return (
     <section
       id="home"
-      className="relative pt-32 pb-24 xl:pt-0 xl:pb-0 min-h-screen flex items-center scroll-mt-24"
+      className="relative pt-32 pb-12 md:pb-16 xl:pt-0 xl:pb-0 min-h-screen flex items-center scroll-mt-24"
     >
       {/* Decorative background */}
       <div className="absolute top-0 right-0 w-1/2 h-full bg-linear-to-l from-primary/5 to-transparent pointer-events-none" />
