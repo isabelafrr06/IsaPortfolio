@@ -90,6 +90,31 @@
         "title": "Maquiz CR",
         "description": "Portafolio artístico con galería dinámica y presentación de proyectos, diseñado para una experiencia de navegación visual y atractiva.",
         "url": "https://maquizcr.vercel.app"
+      },
+      {
+        "title": "Paint Pals",
+        "description": "Aplicación de colorear para niños con pintura libre, galería guardada y libros temáticos de letras, números, animales y más.",
+        "url": "https://paintpals.isastoretech.com"
+      },
+      {
+        "title": "MR. Express",
+        "description": "Sitio web para una mensajería del mismo día en el Gran Área Metropolitana de Costa Rica, con cobertura por distrito, tarifas, servicios y agenda en línea.",
+        "url": "https://mr-expresscr.com"
+      },
+      {
+        "title": "Giveaway Picker",
+        "description": "Herramienta de sorteos que elige ganadores a partir de una publicación de Facebook o comentarios pegados, con filtros por palabra clave, una participación por persona y aleatoriedad criptográfica.",
+        "url": "https://giveawaypicker.isastoretech.com"
+      },
+      {
+        "title": "DVD & Video Cinema Club",
+        "description": "Catálogo para un videoclub costarricense con una muestra de más de 30 mil películas y series clásicas, búsqueda por género y título, y consultas por WhatsApp.",
+        "url": "https://videocinemaclub.peliculasycursos.workers.dev"
+      },
+      {
+        "title": "Costa Rica Ropa para Perros",
+        "description": "Sitio de cursos para estudiar en casa, encabezado por patronaje y confección de ropa para mascotas, con temarios, material en PDF e inscripción por WhatsApp para cursos y paquetes.",
+        "url": "https://cursosropaparaperros.peliculasycursos.workers.dev"
       }
     ],
     "visitProject": "Visitar Proyecto"
