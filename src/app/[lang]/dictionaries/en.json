@@ -124,7 +124,9 @@
         "image": "/projects/ropamascotas.jpg"
       }
     ],
-    "visitProject": "Visit Project"
+    "visitProject": "Visit Project",
+    "viewMore": "View all projects",
+    "viewLess": "Show fewer projects"
   },
   "skills": {
     "eyebrow": "What I Work With",
