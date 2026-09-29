@@ -29,8 +29,8 @@
     "title": "Un poco",
     "titleHighlight": "sobre mí.",
     "narrative": [
-      "Soy graduada en Computación de la Universidad de Costa Rica y me gusta construir software que la gente realmente use. Parte de lo que sé viene de sacar proyectos reales de principio a fin, no solo de los cursos.",
-      "Empecé con soporte técnico y reparaciones, seguí con herramientas internas para una diferentes proyectos, y eso se convirtió en productos en línea que diseñé, construí y desplegué yo misma.",
+      "Soy graduada en Computación de la Universidad de Costa Rica y me gusta construir software que la gente realmente use. Parte de lo que sé viene de sacar proyectos reales de principio a fin.",
+      "Empecé con soporte técnico y reparaciones, seguí con herramientas internas para diferentes proyectos, y eso se convirtió en productos en línea que diseñé, construí y desplegué yo misma.",
       "Me importa la estructura limpia, el código legible y las interfaces que se sienten obvias de usar. Ahora busco un equipo donde pueda seguir aprendiendo y aportar desde el primer día."
     ],
     "facts": [
@@ -66,7 +66,7 @@
       {
         "period": "2020 — 2024",
         "title": "Técnica en Computación",
-        "company": "Consultoría Independiente",
+        "company": "Independiente",
         "description": "Reparaciones de hardware, instalación de software y redes para personas y pequeñas empresas."
       },
       {

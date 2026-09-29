@@ -6,10 +6,8 @@ type ExpDict = Dictionary["experience"];
 
 export default function ExperienceSection({ dict }: { dict: ExpDict }) {
   return (
-    <Section id="experience" className="pt-4 md:pt-6">
-      <SectionHeading eyebrow={dict.eyebrow} quiet>
-        {dict.sectionTitle}
-      </SectionHeading>
+    <Section id="experience">
+      <SectionHeading eyebrow={dict.eyebrow}>{dict.sectionTitle}</SectionHeading>
 
       <ol className="border-t border-outline-variant/10">
         {dict.items.map((item) => (
