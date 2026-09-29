@@ -25,16 +25,16 @@ export default async function Home({
       <main>
         <HeroSection heroDict={dict.hero} aboutDict={dict.about} />
         <RevealOnScroll>
-          <AboutSection dict={dict.about} />
-        </RevealOnScroll>
-        <RevealOnScroll>
-          <ExperienceSection dict={dict.experience} />
-        </RevealOnScroll>
-        <RevealOnScroll>
           <ProjectsSection dict={dict.projects} />
         </RevealOnScroll>
         <RevealOnScroll>
+          <AboutSection dict={dict.about} />
+        </RevealOnScroll>
+        <RevealOnScroll>
           <SkillsSection dict={dict.skills} />
+        </RevealOnScroll>
+        <RevealOnScroll>
+          <ExperienceSection dict={dict.experience} />
         </RevealOnScroll>
         <RevealOnScroll>
           <ContactSection dict={dict.contact} lang={lang} />

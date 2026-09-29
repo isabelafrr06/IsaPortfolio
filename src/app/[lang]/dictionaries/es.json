@@ -55,25 +55,25 @@
         "period": "2025 — Actualidad",
         "title": "Desarrolladora de Software Freelance",
         "company": "Independiente",
-        "description": "Desarrollo de aplicaciones web y soluciones de software full-stack a la medida para clientes y proyectos independientes. Gestión del ciclo completo, desde diseño UI/UX y arquitectura de sistemas hasta implementación, integración de bases de datos y despliegue en la nube."
+        "description": "Aplicaciones web a la medida para clientes, desde el diseño de la interfaz hasta el despliegue."
       },
       {
         "period": "2024",
         "title": "Práctica Profesional Supervisada",
         "company": "UCR - Aldeas SOS",
-        "description": "Colaboré con un equipo para construir herramientas de software internas para una organización sin fines de lucro, mejorando la gestión de datos y optimizando las operaciones diarias. Adquirí experiencia práctica en desarrollo full-stack, metodologías ágiles y entrega de soluciones alineadas con las necesidades reales del usuario."
+        "description": "Herramientas internas para una organización sin fines de lucro, en equipo durante la práctica supervisada."
       },
       {
         "period": "2020 — 2024",
         "title": "Técnica en Computación",
         "company": "Consultoría Independiente",
-        "description": "Brindé soporte técnico a personas y pequeñas empresas, gestionando reparaciones de hardware, instalación de software y configuración de redes. Desarrollé sólidas habilidades de diagnóstico y la capacidad de explicar conceptos técnicos en un lenguaje accesible."
+        "description": "Reparaciones de hardware, instalación de software y redes para personas y pequeñas empresas."
       },
       {
         "period": "2019 — 2020",
         "title": "Diseñadora CAD",
         "company": "Align Technology",
-        "description": "Diseñé planes de tratamiento dental personalizados utilizando software CAD especializado, creando modelos 3D precisos para guiar el cuidado ortodóntico. Fortalecí mi atención al detalle, razonamiento espacial y capacidad de entregar trabajo de alta calidad en plazos ajustados."
+        "description": "Planes de tratamiento dental personalizados en CAD para cuidado ortodóntico."
       }
     ]
   },
@@ -84,37 +84,44 @@
       {
         "title": "IsaStore CR",
         "description": "Plataforma de comercio electrónico para electrónica y accesorios con catálogo de productos, carrito de compras y proceso de pago fluido — construida y desplegada de principio a fin.",
-        "url": "https://isastorecr.vercel.app"
+        "url": "https://isastoretech.com",
+        "image": "/projects/isastore.jpg"
       },
       {
         "title": "Maquiz CR",
         "description": "Portafolio artístico con galería dinámica y presentación de proyectos, diseñado para una experiencia de navegación visual y atractiva.",
-        "url": "https://maquizcr.vercel.app"
+        "url": "https://maquizcr.vercel.app",
+        "image": "/projects/maquiz.jpg"
       },
       {
         "title": "Paint Pals",
         "description": "Aplicación de colorear para niños con pintura libre, galería guardada y libros temáticos de letras, números, animales y más.",
-        "url": "https://paintpals.isastoretech.com"
+        "url": "https://paintpals.isastoretech.com",
+        "image": "/projects/paintpals.jpg"
       },
       {
         "title": "MR. Express",
         "description": "Sitio web para una mensajería del mismo día en el Gran Área Metropolitana de Costa Rica, con cobertura por distrito, tarifas, servicios y agenda en línea.",
-        "url": "https://mr-expresscr.com"
+        "url": "https://mr-expresscr.com",
+        "image": "/projects/mrexpress.jpg"
       },
       {
         "title": "Giveaway Picker",
         "description": "Herramienta de sorteos que elige ganadores a partir de una publicación de Facebook o comentarios pegados, con filtros por palabra clave, una participación por persona y aleatoriedad criptográfica.",
-        "url": "https://giveawaypicker.isastoretech.com"
+        "url": "https://giveawaypicker.isastoretech.com",
+        "image": "/projects/giveaway.jpg"
       },
       {
         "title": "DVD & Video Cinema Club",
         "description": "Catálogo para un videoclub costarricense con una muestra de más de 30 mil películas y series clásicas, búsqueda por género y título, y consultas por WhatsApp.",
-        "url": "https://videocinemaclub.peliculasycursos.workers.dev"
+        "url": "https://videocinemaclub.peliculasycursos.workers.dev",
+        "image": "/projects/videocinema.jpg"
       },
       {
         "title": "Costa Rica Ropa para Perros",
         "description": "Sitio de cursos para estudiar en casa, encabezado por patronaje y confección de ropa para mascotas, con temarios, material en PDF e inscripción por WhatsApp para cursos y paquetes.",
-        "url": "https://cursosropaparaperros.peliculasycursos.workers.dev"
+        "url": "https://cursosropaparaperros.peliculasycursos.workers.dev",
+        "image": "/projects/ropamascotas.jpg"
       }
     ],
     "visitProject": "Visitar Proyecto"

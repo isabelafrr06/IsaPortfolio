@@ -9,10 +9,10 @@ type NavDict = Dictionary["nav"];
 // Each key doubles as the id of the section it points to.
 const navKeys = [
   "home",
-  "about",
-  "experience",
   "projects",
+  "about",
   "skills",
+  "experience",
   "contact",
 ] as const;
 

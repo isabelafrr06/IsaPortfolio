@@ -16,8 +16,20 @@ export default function ProjectsSection({ dict }: { dict: ProjectsDict }) {
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group glass-card rounded-lg p-8 flex flex-col gap-4 hover:bg-surface-container-high transition-all duration-300 border-l-4 border-transparent hover:border-primary"
+            className="group glass-card rounded-lg overflow-hidden flex flex-col hover:bg-surface-container-high transition-all duration-300 border-l-4 border-transparent hover:border-primary"
           >
+            <div className="aspect-[16/10] overflow-hidden bg-black/30">
+              <img
+                src={project.image}
+                alt=""
+                width={1400}
+                height={875}
+                loading="lazy"
+                className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </div>
+
+            <div className="flex flex-1 flex-col gap-4 p-6 sm:p-8">
             <div className="flex items-center justify-between gap-4">
               <h3 className="text-xl sm:text-2xl font-[family-name:var(--font-headline)] font-bold group-hover:text-primary transition-colors">
                 {project.title}
@@ -44,6 +56,7 @@ export default function ProjectsSection({ dict }: { dict: ProjectsDict }) {
             <span className="text-tertiary font-mono text-xs uppercase tracking-widest mt-auto pt-2">
               {dict.visitProject}&nbsp;&rarr;
             </span>
+            </div>
           </a>
         ))}
       </div>
