@@ -88,6 +88,18 @@
         "image": "/projects/isastore.jpg"
       },
       {
+        "title": "Rumbos",
+        "description": "Delivery management platform for Costa Rican couriers, bringing together online requests, driver routes, cash and SINPE collection, live tracking, and merchant statements.",
+        "url": "https://rumboscr.app",
+        "image": "/projects/rumbos.jpg"
+      },
+      {
+        "title": "MR. Express",
+        "description": "Website for a same-day courier across Costa Rica’s Greater Metropolitan Area, with coverage by district, rates, services, and online scheduling.",
+        "url": "https://mr-expresscr.com",
+        "image": "/projects/mrexpress.jpg"
+      },
+      {
         "title": "Maquiz CR",
         "description": "Artist portfolio with a dynamic gallery and project showcases, designed for a smooth and visually engaging browsing experience.",
         "url": "https://maquizcr.vercel.app",
@@ -98,12 +110,6 @@
         "description": "Coloring app for children with free painting, a saved gallery, and themed books covering letters, numbers, animals, and more.",
         "url": "https://paintpals.isastoretech.com",
         "image": "/projects/paintpals.jpg"
-      },
-      {
-        "title": "MR. Express",
-        "description": "Website for a same-day courier across Costa Rica’s Greater Metropolitan Area, with coverage by district, rates, services, and online scheduling.",
-        "url": "https://mr-expresscr.com",
-        "image": "/projects/mrexpress.jpg"
       },
       {
         "title": "Giveaway Picker",

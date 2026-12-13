@@ -88,6 +88,18 @@
         "image": "/projects/isastore.jpg"
       },
       {
+        "title": "Rumbos",
+        "description": "Plataforma de gestión de entregas para mensajerías en Costa Rica que reúne solicitudes en línea, rutas de mensajeros, cobro en efectivo o SINPE, seguimiento en vivo y estados de cuenta para comercios.",
+        "url": "https://rumboscr.app",
+        "image": "/projects/rumbos.jpg"
+      },
+      {
+        "title": "MR. Express",
+        "description": "Sitio web para una mensajería del mismo día en el Gran Área Metropolitana de Costa Rica, con cobertura por distrito, tarifas, servicios y agenda en línea.",
+        "url": "https://mr-expresscr.com",
+        "image": "/projects/mrexpress.jpg"
+      },
+      {
         "title": "Maquiz CR",
         "description": "Portafolio artístico con galería dinámica y presentación de proyectos, diseñado para una experiencia de navegación visual y atractiva.",
         "url": "https://maquizcr.vercel.app",
@@ -98,12 +110,6 @@
         "description": "Aplicación de colorear para niños con pintura libre, galería guardada y libros temáticos de letras, números, animales y más.",
         "url": "https://paintpals.isastoretech.com",
         "image": "/projects/paintpals.jpg"
-      },
-      {
-        "title": "MR. Express",
-        "description": "Sitio web para una mensajería del mismo día en el Gran Área Metropolitana de Costa Rica, con cobertura por distrito, tarifas, servicios y agenda en línea.",
-        "url": "https://mr-expresscr.com",
-        "image": "/projects/mrexpress.jpg"
       },
       {
         "title": "Giveaway Picker",
